@@ -1,5 +1,5 @@
 
-Use this command to upload the firmware and SPIFFS partition to the ESP8266 with 4MB internal flash:
+Use [ESPtool.py](https://github.com/espressif/esptool) to upload the firmware and SPIFFS partition to the ESP8266 with 4MB internal flash:
 
 ```bash
 python esptool.py --port COM# write_flash -fm dout -fs 4MB 0x0000 firmware.bin 0x00100000 spiffs.bin
