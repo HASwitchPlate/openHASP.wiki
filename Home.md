@@ -68,36 +68,6 @@ Blank lines are allowed for readability and are ignored.
 Each object type is an ID that indicates which object type that line represents.
 Besides the common properties listed above, each object type can have specific properties.
 
-#### Text Label
-
-**type:1**
-
-| Note: You can include some FontAwesome icons in the text. Include `\u` and the hexadecimal unicode character in the text:
-
-```json
-{"page":2,"id":1,"type":12,"h":24,"w":120,"txt":"\ufe05 Icon Demo"}
-```
-
-LV_HASP_SWITCH	40
-LV_HASP_LED	41
-LV_HASP_DDLIST	50
-	#N/A
-LV_HASP_SLIDER	30
-LV_HASP_GAUGE 	31
-LV_HASP_BAR	32
-LV_HASP_LMETER	33
-	#N/A
-LV_HASP_CPICKER  	20
-LV_HASP_CPICKER  	20
-	#N/A
-LV_HASP_DDLIST	50
-LV_HASP_ROLLER	51
-	#N/A
-LV_HASP_BUTTON  	10
-LV_HASP_BUTTON  	10
-LV_HASP_BUTTON  	10
-
-
 
 #### Button
 **type:10**
@@ -115,12 +85,16 @@ LV_HASP_BUTTON  	10
 | val      | int16      | no       | 0          | The value: 1 for checked, 0 for unchecked
 | txt      | string     | no       | "Checkbox" | The label of the checkbox
 
-### Label
+### Text Label
 **type:12**
 
 | Property | Value      | Required | Default    | Description
 |----------|------------|----------|------------|--------------
 | txt      | string     | no       | "Text"     | The text of the label
+
+```json
+{"page":2,"id":1,"type":12,"h":24,"w":120,"txt":"\ufe05 Icon Demo"}
+```
 
 ### Spinner
 **type:21**
