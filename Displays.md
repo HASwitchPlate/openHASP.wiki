@@ -21,7 +21,7 @@ Touch Input
 
 This is the development display of choice. It has a 320x240 ILI9341 touchscreen and supports backlight dimming via PWM. The touchcontroller is a XPT2046 Resistive Touch driver.
 
-The screen is plug-and-play with these MCU's:
+The screen is **plug-and-play** with these MCU's:
 - ESP8266:
     - Wemos D1 Mini
     - Lolin D1 Mini Pro V2.0.0
@@ -30,4 +30,4 @@ The screen is plug-and-play with these MCU's:
     - TTGO T7 V1.3 MINI32 ESP32 (Rev1)
     - LOLIN D32 Pro V2.0.0 *using an extra TFT cable*
 
-If you have another MCU, you can still use the sceen using jumper cables. Or you can solder a row of headers at the bottom of the display to plug it into a breadboard.
+If you have another MCU, you can still use this display using jumper cables. Or you can solder a row of headers at the bottom of the display to plug it into a breadboard.
