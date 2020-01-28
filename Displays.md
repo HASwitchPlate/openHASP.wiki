@@ -19,7 +19,7 @@ Touch Input
 
 ## Lolin TFT 2.4"
 
-This is the developement display of choice. It has a 240x320 ILI9143 touchscreen and supports backlight dimming via PWM. The touchcontroller is a XPT2046 Resistive Touch driver.
+This is the development display of choice. It has a 320x240 ILI9341 touchscreen and supports backlight dimming via PWM. The touchcontroller is a XPT2046 Resistive Touch driver.
 
 The screen is plug-and-play with these MCU's:
 - ESP8266:
