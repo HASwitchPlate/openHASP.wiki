@@ -16,3 +16,16 @@
 
 Touch Input
 - XPT2046 Resistive Touch driver
+
+## Lolin TFT 2.4"
+
+This is the developement display of choice. It has an ILI9143 touchscreen and supports backlight dimming via PWM.
+
+The screen is plug-and-play with these MCU's:
+- ESP8266:
+    - Wemos D1 Mini
+    - Lolin D1 Mini Pro V2.0.0
+- ESP32: *(only solder the inner row)*
+    - Wemos W1 Mini ESP32
+    - TTGO T7 V1.3 MINI32 ESP32 (Rev1)
+    - LOLIN D32 Pro V2.0.0 *using an extra TFT cable*
