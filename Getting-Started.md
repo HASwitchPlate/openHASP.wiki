@@ -1,13 +1,11 @@
-## Getting Started
-
-### Get the firmware
+## Get the firmware
 
 - Download .bin file
 - Compile yourself
 
-### Upload the firmware
+## Upload the firmware
 
-### Out Of The Box Experience (OOBE)
+## Out Of The Box Experience (OOBE)
 
 At first boot or when no wifi setup is found, the device will create an initial Access Point for configuring the device:
 - Connect to the AP by scanning the QR on the display
@@ -17,7 +15,7 @@ At first boot or when no wifi setup is found, the device will create an initial 
 - Click Save Settings
 - The device will reboot and connect to your wireless LAN
 
-### Enter MQTT Settings
+## Enter MQTT Settings
 - Browse to the web interface http://<ipaddress>
 - Click Configuration > MQTT Settings
 - Enter the broker IP or hostname
@@ -27,7 +25,7 @@ At first boot or when no wifi setup is found, the device will create an initial 
 
 The device will now connect to your MQTT broker.
 
-### Change HASP Settings
+## Change HASP Settings
 - Upload pages.jsonl
 - Upload a custom font
 - Upload FontAwesome font
