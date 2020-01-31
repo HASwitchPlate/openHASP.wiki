@@ -8,12 +8,15 @@
 ## Out Of The Box Experience (OOBE)
 
 At first boot or when no wifi setup is found, the device will create an initial Access Point for configuring the device:
-- Connect to the AP by scanning the QR on the display
-- Check the log for AP and password
+- Connect to the temporary Access Point:
+  - Scan the QR on the display, if available
+  - Check the serial log for the SSID and password
 - Browse to http://192.168.4.1
-- Enter your wifi SSID and password
+- Enter your the SSID and password for joining your own wireless network
 - Click Save Settings
-- The device will reboot and connect to your wireless LAN
+- The device will automatically reboot and connect to your wireless LAN
+
+_Note_: The wifi credentials can be saved into the .bin file when you compile the firmware yourself.
 
 ## Enter MQTT Settings
 - Browse to the web interface http://<ipaddress>
@@ -24,6 +27,8 @@ At first boot or when no wifi setup is found, the device will create an initial 
 - Click Main Menu > Reboot to restart and activate the new settings
 
 The device will now connect to your MQTT broker.
+
+_Note_: The MQTT settings can be saved into the .bin file when you compile the firmware yourself.
 
 ## Change HASP Settings
 - Upload project files:
