@@ -1,5 +1,3 @@
-# Display Support
-
 ## [SPI Displays][2]
 - ILI9341 320x240 4-wire SPI Touch Screen:
     - Lolin TFT 2.4 Touch Shield [aliexpress][3]
