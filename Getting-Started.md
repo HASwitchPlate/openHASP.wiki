@@ -21,15 +21,18 @@ At first boot or when no wifi setup is found, the device will create an initial 
 - Enter the broker IP or hostname
 - Optionally enter the MQTT username and password
 - Click Save Settings
-- Click Back > Reboot Device to activate the new settings
+- Click Main Menu > Reboot to restart and activate the new settings
 
 The device will now connect to your MQTT broker.
 
 ## Change HASP Settings
-- Upload pages.jsonl
-- Upload a custom font
-- Upload FontAwesome font
+- Upload project files:
+  - Upload pages.jsonl
+  - Upload a custom .zi font
+  - Upload FontAwesome font
 - Select the HASP theme and choose an accent color
 - Set the Custom Font
 - Click Save Settings
-- Click Back > Reboot Device to activate the new settings
+- Click Main Menu > Reboot to restart and activate the new settings
+
+You should now be presented with the layout defined in pages.jsonl
