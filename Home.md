@@ -25,8 +25,8 @@ The order of objects dictates the layer on the page from bottom to top.
 
 Example Objects
 ```json
-{"page":2,"id":1,"type":12,"x":20,"y":20,"h":50,"w":50,"enable":"true","hidden":"false"}
-{"page":2,"id":2,"type":50,"x":20,"y":120,"h":100,"w":150,"enable":"false","hidden":"false"}
+{"page":2,"id":1,"objid":12,"x":20,"y":20,"h":50,"w":50,"enable":"true","hidden":"false"}
+{"page":2,"id":2,"objid":50,"x":20,"y":120,"h":100,"w":150,"enable":"false","hidden":"false"}
 ```
 
 These are the common properties shared among all objects:
@@ -35,7 +35,7 @@ These are the common properties shared among all objects:
 |----------|------------|----------|---------|------------
 | page     | 0-255      | yes      | n/a     | ID of the page the object appears on
 | id       | 0-255      | yes      | n/a     | ID of the object on this page
-| type     | 0-255      | yes      | n/a     | ID of the object type *(see below)*
+| objid    | 0-255      | yes      | n/a     | ID of the object type *(see below)*
 | x        | int16      | no       | 0       | horizontal position on the page
 | y        | int16      | no       | 0       | vertical position on the page
 | w        | int16      | no       | 0       | width of the object
@@ -50,7 +50,7 @@ The maximum number of pages and objects is limited by the memory available in th
 You can still hide the object on select pages if needed. Objects on this page appear on top of any objects on the underlying page.
 
 ### Comments
-If any of the required `page`, `id` or `type` properties are missing -*and the line is still valid json*- then it is interpreted as a comment and skipped.
+If any of the required `page`, `id` or `objid` properties are missing -*and the line is still valid json*- then it is interpreted as a comment and skipped.
 
 Example comments
 ```json
@@ -70,7 +70,7 @@ Besides the common properties listed above, each object type can have specific p
 
 
 #### Button
-**type:10**
+**objid:10**
 
 | Property | Value      | Required | Default | Description
 |----------|------------|----------|---------|--------------
@@ -78,7 +78,7 @@ Besides the common properties listed above, each object type can have specific p
 
 
 ### Checkbox
-**type:11**
+**objid:11**
 
 | Property | Value      | Required | Default    | Description
 |----------|------------|----------|------------|--------------
@@ -86,18 +86,18 @@ Besides the common properties listed above, each object type can have specific p
 | txt      | string     | no       | "Checkbox" | The label of the checkbox
 
 ### Text Label
-**type:12**
+**objid:12**
 
 | Property | Value      | Required | Default    | Description
 |----------|------------|----------|------------|--------------
 | txt      | string     | no       | "Text"     | The text of the label
 
 ```json
-{"page":2,"id":1,"type":12,"h":24,"w":120,"txt":"\ufe05 Icon Demo"}
+{"page":2,"id":1,"objid":12,"h":24,"w":120,"txt":"\ufe05 Icon Demo"}
 ```
 
 ### Spinner
-**type:21**
+**objid:21**
 
 | Property  | Value      | Required | Default | Description
 |-----------|------------|----------|---------|--------------
@@ -106,7 +106,7 @@ Besides the common properties listed above, each object type can have specific p
 | thickness | int16      | no       | dep. on theme | The width of the arcline
 
 ### Colorpicker
-**type:20**
+**objid:20**
 
 | Property | Value      | Required | Default | Description
 |----------|------------|----------|---------|--------------
@@ -114,7 +114,7 @@ Besides the common properties listed above, each object type can have specific p
 
 
 ### Slider
-**type:30**
+**objid:30**
 
 | Property | Value      | Required | Default |
 |----------|------------|----------|---------|
@@ -123,7 +123,7 @@ Besides the common properties listed above, each object type can have specific p
 | val      | int16      | no       | 0       |
 
 ### Double Slider
-**type:30**
+**objid:30**
 
 | Property | Value      | Required | Default |
 |----------|------------|----------|---------|
@@ -133,7 +133,7 @@ Besides the common properties listed above, each object type can have specific p
 
 
 ### Gauge
-**type:31**
+**objid:31**
 
 | Property | Value      | Required | Default |
 |----------|------------|----------|---------|
@@ -143,7 +143,7 @@ Besides the common properties listed above, each object type can have specific p
 
 
 ### Progressbar
-**type:32**
+**objid:32**
 
 | Property | Value      | Required | Default |
 |----------|------------|----------|---------|
@@ -153,14 +153,14 @@ Besides the common properties listed above, each object type can have specific p
 
 
 ### Switch
-**type:40**
+**objid:40**
 
 | Property | Value      | Required | Default |
 |----------|------------|----------|---------|
 | val      | int16      | no       | 0       |
 
 ### LED Indicator
-**type:41**
+**objid:41**
 
 | Property   | Value      | Required | Default | Description
 |------------|------------|----------|---------|---------------
@@ -168,7 +168,7 @@ Besides the common properties listed above, each object type can have specific p
 | brightness | int16      | no       | 50      | The brightness of the indicator when off
 
 ### Drop-down List
-**type:50**
+**objid:50**
 
 | Property | Value      | Required | Default |
 |----------|------------|----------|---------|
@@ -177,7 +177,7 @@ Besides the common properties listed above, each object type can have specific p
 | val      | int16      | no       | 0       |
 
 ### Roller
-**type:51**
+**objid:51**
 
 | Property | Value      | Required | Default |
 |----------|------------|----------|---------|
@@ -191,30 +191,27 @@ This is a real-world demo `pages.jsonl` file:
 
 ```json
 {"comment":"---------- Page 0 ----------"}
-{"objid":10,"id":1,"page":0,"x":10,"y":45,"w":220,"h":55,"toggle":"TRUE","txt":"Toggle Me"}
+{"objid":10,"id":1,"page":0,"x":10,"y":45,"w":220,"h":55,"toggle":"TRUE","txt":"Toggle Me \uf0a6"}
 {"objid":11,"id":2,"page":0,"x":10,"y":100,"w":220,"h":55,"txt":"Checkbox 1"}
-{"objid":12,"id":3,"page":0,"x":10,"y":10,"w":220,"h":30,"txt":"Text Label 1"}
+{"objid":12,"id":3,"page":0,"x":10,"y":10,"w":220,"h":30,"txt":"Text Label 1","align":1,"padh":50}
 {"objid":40,"id":4,"page":0,"x":70,"y":205,"w":100,"h":55}
 {"objid":41,"id":5,"page":0,"x":10,"y":205,"w":55,"h":55}
-{"objid":50,"id":6,"page":0,"x":10,"y":150,"w":150,"txt":"Option1\nOption 2\nOption 3"}
+{"objid":50,"id":6,"page":0,"x":10,"y":150,"w":150,"txt":"\uf007 Option 1\n\uf007 Option 2\n\uf007 Option 3"}
 {"objid":21,"id":7,"page":0,"x":165,"y":140,"w":70,"h":70}
-
 {"comment":"---------- Page 1 ----------"}
 {"objid":30,"id":1,"page":1,"x":10,"y":170,"w":200,"h":50}
-{"objid":31,"id":2,"page":1,"x":13,"y":10,"w":100,"h":100}
-{"objid":32,"id":3,"page":1,"x":10,"y":110,"w":200,"h":50}
-{"objid":33,"id":4,"page":1,"x":127,"y":10,"w":100,"h":100}
-
+{"objid":31,"id":3,"page":1,"x":13,"y":10,"w":100,"h":100}
+{"objid":32,"id":4,"page":1,"x":10,"y":110,"w":200,"h":50}
+{"objid":33,"id":5,"page":1,"x":127,"y":10,"w":100,"h":100}
+{"objid":12,"id":10,"page":1,"x":0,"y":0,"w":70,"h":50,"parentid":5,"txt":"\uf00c OK"}
 {"comment":"---------- Page 2 ----------"}
 {"objid":20,"id":1,"page":2,"x":20,"y":0,"w":200,"h":200}
 {"objid":20,"id":2,"page":2,"x":20,"y":210,"w":200,"h":50,"rect":"TRUE"}
-
 {"comment":"---------- Page 3 ----------"}
 {"objid":50,"id":1,"page":3,"x":10,"y":10,"w":220,"txt":"Spring\nSummer\nAutumn\nWinter"}
-{"objid":51,"id":2,"page":3,"x":40,"y":50,"w":160,"txt":"2018\n2019\n2020\n2021\n2022\n2023\n2024"}
-
+{"objid":51,"id":2,"page":3,"x":40,"y":50,"w":160,"txt":"2018\n2019\n2020\n2021\n2022\n2023\n2024","rows":4}
 {"comment":"---------- Page 254 ----------"}
-{"objid":10,"id":1,"page":254,"x":0,"y":270,"w":80,"h":50,"txt":"\uF053 Prev"}
-{"objid":10,"id":2,"page":254,"x":80,"y":270,"w":80,"h":50,"txt":"\uF015 Home"}
-{"objid":10,"id":3,"page":254,"x":160,"y":270,"w":80,"h":50,"txt":"Next \uF054"}
+{"objid":10,"id":1,"page":254,"x":0,"y":270,"w":75,"h":50,"opacity":100,"txt":"\uF053 Prev"}
+{"objid":10,"id":2,"page":254,"x":75,"y":270,"w":90,"h":50,"opacity":100,"txt":"\uF015 Home"}
+{"objid":10,"id":3,"page":254,"x":165,"y":270,"w":75,"h":50,"opacity":100,"txt":"Next \uF054"}
 ```
