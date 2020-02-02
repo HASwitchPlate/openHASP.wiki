@@ -1,3 +1,18 @@
+## Hardware
+
+MCU: Any ESP32 or ESP8266 should work.<br>TFT: Any screen supported by the TFT_eSPI library
+
+This setup is recommended for *plug-and-play* support:
+- Lolin TFT 2.4" Touch Shield with __one__ of these MCUs:
+  - ESP8266:
+    - Wemos D1 Mini
+    - Lolin D1 Mini Pro V2.0.0
+  - ESP32: (only solder the inner row)
+    - Wemos W1 Mini ESP32
+    - TTGO T7 V1.3 MINI32 ESP32 (Rev1)
+    - LOLIN D32 Pro V2.0.0 with the extra **TFT cable**
+
+
 ## Get the firmware
 
 - Download .bin file (not yet available in aplha stage)
