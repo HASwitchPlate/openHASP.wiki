@@ -1,7 +1,7 @@
 ## Get the firmware
 
-- Download .bin file
-- Compile yourself
+- Download .bin file (not yout available in aplha stage)
+- Compile yourself using Platform IO
 
 ## Upload the firmware
 
