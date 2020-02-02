@@ -15,7 +15,7 @@ When a malformed line is encountered, the processing of the rest of the file sto
 If you are missing objects, check the logs to see which line was processed last.
 You probably have a typo in the following line which blocks parsing the rest of the file.
 
-| Note: The complete file in it entirety is not a valid json file.
+| Note: The complete file in its entirety is not a valid json file.
 Each individual line however must be a valid json object.
 The file extension is `.jsonl` and not `.json`.
 
