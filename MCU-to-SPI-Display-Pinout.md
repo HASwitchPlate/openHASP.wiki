@@ -1,5 +1,7 @@
 ## Wemos D1 Mini
 
+7 GPIOs are required to drive the SPI touch display:
+
 Pin	|Function	|ESP8266 Pin          |Display Pin | Touch Pin
 --------|---------------|----------------------|------------|----------
 TX	|TXD	        |TXD                   |
