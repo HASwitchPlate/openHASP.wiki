@@ -2,7 +2,7 @@
 
 You can define the layout of the pages by creating a special file on the SPIFFS file system.
 This layout is read each time HASP starts up.
-Currently, you need to upload the partition with this file *(and any other resource assets like fonts and images)* as a separate partition.
+You can upload this file *(and other resource assets like fonts and images)* in the web interface Configuration > HASP Settings.
 
 ## pages.jsonl
 
