@@ -1,4 +1,4 @@
-# Upload .bin file
+## Upload .bin file
 
 Use [ESPtool.py](https://github.com/espressif/esptool) to upload the firmware and optionally a demo SPIFFS partition to the ESP8266 with 4MB internal flash:
 
@@ -8,7 +8,7 @@ python esptool.py --port COM# write_flash -fm dout -fs 4MB 0x0000 firmware.bin 0
 
 Change `COM#` to the correct COM port, like `COM3`
 
-# Compile in Platform IO
+## Compile in Platform IO
 
 ```
 [platformio]
