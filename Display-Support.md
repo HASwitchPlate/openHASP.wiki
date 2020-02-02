@@ -1,3 +1,5 @@
+Hasp-lvgl uses the TFT_eSPI library by Bodmer to drive the display. So theoretically any screen supported by TFT_eSPI should work. At this time, focus is on the ubiquitous ILI9341 displays but feel free to experiment with other displays.
+
 ## [SPI Displays][2]
 - ILI9341 320x240 4-wire SPI Touch Screen:
     - Lolin TFT 2.4 Touch Shield [aliexpress][3]
