@@ -28,7 +28,7 @@ The screen is **plug-and-play** with these MCU's:
     - Wemos D1 Mini
     - Lolin D1 Mini Pro V2.0.0
 - ESP32: *(only solder the inner row)*
-    - Wemos W1 Mini ESP32
+    - Wemos D1 Mini ESP32
     - TTGO T7 V1.3 MINI32 ESP32 (Rev1)
     - LOLIN D32 Pro V2.0.0 *using an extra TFT cable*
 
