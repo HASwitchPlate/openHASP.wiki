@@ -2,9 +2,9 @@
 
 MCU: Any ESP32 or ESP8266 should work.<br>TFT: Any screen supported by the TFT_eSPI library
 
-The recommended setup for *plug-and-play* support is a Lolin TFT 2.4" Touch Shield with __one__ of these MCUs:
+The recommended setup for *plug-and-play* support is a [Lolin TFT 2.4" Touch Shield](https://github.com/fvanroie/hasp-lvgl/wiki/Display-Support#lolin-tft-24) with __one__ of these MCUs:
   - ESP8266: Wemos D1 Mini or Lolin D1 Mini Pro V2.0.0
-  - ESP32: Wemos W1 Mini ESP32, TTGO T7 V1.3 MINI32 ESP32 (Rev1) or LOLIN D32 Pro V2.0.0 with the extra **TFT cable**
+  - ESP32: Wemos D1 Mini ESP32, TTGO T7 V1.3 MINI32 ESP32 (Rev1) or LOLIN D32 Pro V2.0.0 with the extra **TFT cable**
 
 ## Get the firmware
 
