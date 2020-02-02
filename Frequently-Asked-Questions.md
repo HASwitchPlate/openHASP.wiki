@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+## Index
 
 - [The font looks tiny](#the-font-looks-tiny)
 - [How to use Fontawesome icons?](#how-to-use-fontawesome-icons)
