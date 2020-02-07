@@ -13,10 +13,8 @@ The recommended setup for *plug-and-play* is a [Lolin TFT 2.4" Touch Shield](htt
 
 ## Upload the firmware
 
-- Using ESPupload.py
-- Using PlatformIO
-  - Update the platformio.ini file with the correct COM port
-  - Click Upload & Monitor in the PlatformIO menu
+- [Using ESPupload.py](https://github.com/fvanroie/hasp-lvgl/wiki/Upload-Firmware)
+- [Using PlatformIO](https://github.com/fvanroie/hasp-lvgl/wiki/Upload-Firmware)
 
 ## Out Of The Box Experience (OOBE)
 
