@@ -168,20 +168,29 @@ Besides the common properties listed above, each object type can have specific p
 ### Drop-down List
 **objid:50**
 
-| Property | Value      | Required | Default |
-|----------|------------|----------|---------|
-| min      | int16      | no       | 0       |
-| max      | int16      | no       | 100     |
-| val      | int16      | no       | 0       |
+| Property | Value      | Required | Default | Description
+|----------|------------|----------|---------|--------------------------
+| txt      | string     | no       | ""      | The items separated by \n
+| val      | int16      | no       | 0       | The number of the selected item
+
+To change the currently selected item, use the `val` attribute.
+To change the items in the list, use the `txt` attribute.
+
+When the item is changed both `val` and `txt` of the newly selected item are send out.
+
 
 ### Roller
 **objid:51**
 
-| Property | Value      | Required | Default |
-|----------|------------|----------|---------|
-| min      | int16      | no       | 0       |
-| max      | int16      | no       | 100     |
-| val      | int16      | no       | 0       |
+| Property | Value      | Required | Default | Description
+|----------|------------|----------|---------|--------------------------
+| txt      | string     | no       | ""      | The items separated by \n
+| val      | int16      | no       | 0       | The number of the selected item
+
+To change the currently selected item, use the `val` attribute.
+To change the items in the list, use the `txt` attribute.
+
+When the item is changed both `val` and `txt` of the newly selected item are send out.
 
 ## Example file
 
