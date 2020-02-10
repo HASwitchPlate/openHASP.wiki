@@ -73,7 +73,11 @@ Besides the common properties listed above, each object type can have specific p
 | Property | Value      | Required | Default | Description
 |----------|------------|----------|---------|--------------
 | toggle   | boolean    | no       | true    | When enabled, creates a toggle-on/toggle-off button. If false, creates a normal button
+| val      | int16      | no       | 0          | The value: 1 for toggled, 0 for untoggled
 
+Normal Switches send touch events out as they occor. The possible events are: DOWN, SHORTPRESS, LONGPRESS, HOLD, RELEASE and PRESSLOST. The HOLD event is repeated every 400ms while the button is still pressed. A PRESSLOST event occurs when the object looses the focus while the screen is still being touched.
+
+Toggle Switches only send out their new value when toggled.
 
 ### Checkbox
 **objid:11**
@@ -153,9 +157,9 @@ Besides the common properties listed above, each object type can have specific p
 ### Switch
 **objid:40**
 
-| Property | Value      | Required | Default |
-|----------|------------|----------|---------|
-| val      | int16      | no       | 0       |
+| Property   | Value      | Required | Default | Description
+|------------|------------|----------|---------|---------------
+| val      | int16        | no       | 0       | The value: 1 for on, 0 for off
 
 ### LED Indicator
 **objid:41**
