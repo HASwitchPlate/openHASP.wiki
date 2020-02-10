@@ -166,7 +166,7 @@ Toggle Switches only send out their new value when toggled.
 
 | Property   | Value      | Required | Default | Description
 |------------|------------|----------|---------|---------------
-| val        | 0-100      | no       | 0       | The brightness of the indicator 0-100
+| val        | byte       | no       | 0       | The brightness of the indicator 0-255
 
 ### Drop-down List
 **objid:50**
