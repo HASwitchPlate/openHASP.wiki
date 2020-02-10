@@ -166,8 +166,7 @@ Toggle Switches only send out their new value when toggled.
 
 | Property   | Value      | Required | Default | Description
 |------------|------------|----------|---------|---------------
-| val        | int16      | no       | 0       | 0 for off, 1 for on
-| brightness | int16      | no       | 50      | The brightness of the indicator when off
+| val        | 0-100      | no       | 0       | The brightness of the indicator 0-100
 
 ### Drop-down List
 **objid:50**
