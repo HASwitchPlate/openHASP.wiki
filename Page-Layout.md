@@ -40,7 +40,7 @@ These are the common properties shared among all objects:
 | h        | int16      | no       | 0       | height of the object
 | enable   | true/false | no       | true    | object is clickable
 | hidden   | true/false | no       | false   | object is hidden
-| opacity  | 0-100      | no       | 100     | % that the object is opaque
+| opacity  | 0-255      | no       | 255     | how much the the object is opaque
 
 The maximum number of pages and objects is limited by the memory available in the MCU.
 
