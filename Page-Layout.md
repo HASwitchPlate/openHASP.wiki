@@ -23,8 +23,8 @@ The order of objects dictates the layer on the page from bottom to top.
 
 Example Objects
 ```json
-{"page":2,"id":1,"objid":12,"x":20,"y":20,"h":50,"w":50,"enable":"true","hidden":"false"}
-{"page":2,"id":2,"objid":50,"x":20,"y":120,"h":100,"w":150,"enable":"false","hidden":"false"}
+{"page":2,"id":1,"objid":12,"x":20,"y":20,"h":50,"w":50,"enabled":"true","hidden":"false"}
+{"page":2,"id":2,"objid":50,"x":20,"y":120,"h":100,"w":150,"enabled":"false","hidden":"false"}
 ```
 
 These are the common properties shared among all objects:
@@ -38,7 +38,7 @@ These are the common properties shared among all objects:
 | y        | int16      | no       | 0       | vertical position on the page
 | w        | int16      | no       | 0       | width of the object
 | h        | int16      | no       | 0       | height of the object
-| enable   | true/false | no       | true    | object is clickable
+| enabled  | true/false | no       | true    | object is clickable
 | hidden   | true/false | no       | false   | object is hidden
 | opacity  | 0-255      | no       | 255     | how much the the object is opaque
 
