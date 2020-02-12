@@ -1,6 +1,6 @@
 ## Hardware
 
-You only need an ESP and compatible dispaly:
+You only need an ESP and compatible display:
 - MCU: Any ESP32 or ESP8266 should work
 - TFT: Any screen supported by the TFT_eSPI library
 
