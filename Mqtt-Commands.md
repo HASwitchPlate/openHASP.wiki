@@ -10,7 +10,7 @@ JSON Commands
 ```bash
 hasp/<nodename>/command/json -m "['command1','command2']"
 ```
-Seperate multiple commands by a comma.
+Separate multiple commands by a comma.
 
 ### Set Attributes
 Set the attribute of an object:
