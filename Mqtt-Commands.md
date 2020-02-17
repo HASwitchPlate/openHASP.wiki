@@ -39,6 +39,8 @@ hasp/<nodename>/command/json -m "['dim=50']"
 ```
 Omitting the backlight level will return the current percentage
 
+> Note: The `dim` command depends on a GPIO pin to be connected to control the the TFT_LED backlight via a transistor. 
+
 ### Reboot
 Reboot the device:
 ```bash
