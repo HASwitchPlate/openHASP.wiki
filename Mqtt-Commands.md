@@ -58,3 +58,5 @@ hasp/<nodename>/command -m 'calibrate'
 hasp/<nodename>/command/calibrate
 hasp/<nodename>/command/json -m "['calibrate']"
 ```
+
+You need to issue a soft reboot command to save the new calibration settings. If you do a hard reset of the device, the calibration settings will be lost.
