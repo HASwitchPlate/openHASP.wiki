@@ -61,6 +61,17 @@ hasp/<nodename>/command/json -m "['calibrate']"
 
 You need to issue a soft reboot command to save the new calibration settings. If you do a hard reset of the device, the calibration settings will be lost.
 
+
+### Wake Up
+Simulates a touch event on the display:
+```bash
+hasp/<nodename>/command -m 'wakeup'
+hasp/<nodename>/command/wakeup
+hasp/<nodename>/command/json -m "['wakeup']"
+```
+
+This simulates a user input event and resets the idle timer. The screen will wake up from idle if it was asleep. The idle timers are reset to 0.
+
 ### Status Update
 Report the status of the MCU:
 ```bash
