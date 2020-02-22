@@ -2,31 +2,35 @@
 
 Individual commands:
 ```bash
-hasp/<nodename>/command -m '<command1>'
+Topic                                    Payload
+hasp/<nodename>/command                  <command1>
 hasp/<nodename>/command/<command2>
 ```
 
 JSON Commands
 ```bash
-hasp/<nodename>/command/json -m "['command1','command2']"
+Topic                                    Payload
+hasp/<nodename>/command/json             ['command1','command2']
 ```
 Separate multiple commands by a comma.
 
 ### Set Attributes
 Set the attribute of an object:
 ```bash
-hasp/<nodename>/command -m 'p[0].b[1].val=100'
-hasp/<nodename>/command/p[0].b[2].txt -m "Text"
-hasp/<nodename>/command/json -m "['p[0].b[1].x=120','p[0].b[2].txt=\"Something\"']"
+Topic                                    Payload
+hasp/<nodename>/command                  p[0].b[1].val=100
+hasp/<nodename>/command/p[0].b[2].txt    Some Text
+hasp/<nodename>/command/json             ['p[0].b[1].x=120','p[0].b[2].txt="Something"']
 ```
 Omitting the value will return the current value of that attribute
 
 ### Change Page
 Change the current page:
 ```bash
-hasp/<nodename>/command -m 'page 0'
-hasp/<nodename>/command/page -m 0
-hasp/<nodename>/command/json -m "['page 0']"
+Topic                                    Payload
+hasp/<nodename>/command                  page 0
+hasp/<nodename>/command/page             0
+hasp/<nodename>/command/json             ['page 0']
 ```
 Omitting the page-number will return the current page
 
@@ -34,9 +38,10 @@ Omitting the page-number will return the current page
 ### Dim Backlight
 Change the backlight level:
 ```bash
-hasp/<nodename>/command -m 'dim=100'
-hasp/<nodename>/command/dim -m 0
-hasp/<nodename>/command/json -m "['dim=50']"
+Topic                                    Payload
+hasp/<nodename>/command                  dim=100
+hasp/<nodename>/command/dim              0
+hasp/<nodename>/command/json             ['dim=50']
 ```
 Omitting the backlight level will return the current percentage
 
@@ -45,18 +50,20 @@ Omitting the backlight level will return the current percentage
 ### Reboot
 Reboot the device:
 ```bash
-hasp/<nodename>/command -m 'reboot'
+Topic                                    Payload
+hasp/<nodename>/command                  reboot
 hasp/<nodename>/command/reboot
-hasp/<nodename>/command/json -m "['reboot']"
+hasp/<nodename>/command/json             ['reboot']
 ```
 *Note: You can also use `restart´ instead of `reboot´
 
 ### Calibrate
 Start on-screen touch calibration:
 ```bash
-hasp/<nodename>/command -m 'calibrate'
+Topic                                    Payload
+hasp/<nodename>/command                  calibrate
 hasp/<nodename>/command/calibrate
-hasp/<nodename>/command/json -m "['calibrate']"
+hasp/<nodename>/command/json             ['calibrate']
 ```
 
 You need to issue a soft reboot command to save the new calibration settings. If you do a hard reset of the device, the calibration settings will be lost.
@@ -65,9 +72,10 @@ You need to issue a soft reboot command to save the new calibration settings. If
 ### Wake Up
 Simulates a touch event on the display:
 ```bash
-hasp/<nodename>/command -m 'wakeup'
+Topic                                    Payload
+hasp/<nodename>/command                  wakeup
 hasp/<nodename>/command/wakeup
-hasp/<nodename>/command/json -m "['wakeup']"
+hasp/<nodename>/command/json             ['wakeup']
 ```
 
 This simulates a user input event and resets the idle timer. The screen will wake up from idle if it was asleep. The idle timers are reset to 0. Can be useful to keep the screen active using external factors, like motion detection.
@@ -75,9 +83,10 @@ This simulates a user input event and resets the idle timer. The screen will wak
 ### Status Update
 Report the status of the MCU:
 ```bash
-hasp/<nodename>/command -m 'statusupdate'
+Topic                                    Payload
+hasp/<nodename>/command                  statusupdate
 hasp/<nodename>/command/statusupdate
-hasp/<nodename>/command/json -m "['statusupdate']"
+hasp/<nodename>/command/json             ['statusupdate']
 ```
 
 The response will be posted to the state topic:
