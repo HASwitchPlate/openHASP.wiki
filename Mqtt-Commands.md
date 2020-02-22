@@ -60,3 +60,25 @@ hasp/<nodename>/command/json -m "['calibrate']"
 ```
 
 You need to issue a soft reboot command to save the new calibration settings. If you do a hard reset of the device, the calibration settings will be lost.
+
+### Status Update
+Report the status of the MCU:
+```bash
+hasp/<nodename>/command -m 'statusupdate'
+hasp/<nodename>/command/statusupdate
+hasp/<nodename>/command/json -m "['statusupdate']"
+```
+
+The response will be posted to the state topic:
+```json
+    "statusupdate": {
+        "status": "available",
+        "espVersion": "0.0.6",
+        "espUptime": 124,
+        "signalStrength": -72,
+        "haspIP": "10.1.0.148",
+        "heapFree": 5912,
+        "heapFragmentation": 7,
+        "espCore": "2_6_3"
+    }
+```
