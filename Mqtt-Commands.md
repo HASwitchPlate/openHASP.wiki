@@ -70,7 +70,7 @@ hasp/<nodename>/command/wakeup
 hasp/<nodename>/command/json -m "['wakeup']"
 ```
 
-This simulates a user input event and resets the idle timer. The screen will wake up from idle if it was asleep. The idle timers are reset to 0.
+This simulates a user input event and resets the idle timer. The screen will wake up from idle if it was asleep. The idle timers are reset to 0. Can be useful to keep the screen active using external factors, like motion detection.
 
 ### Status Update
 Report the status of the MCU:
