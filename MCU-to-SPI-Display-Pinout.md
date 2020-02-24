@@ -16,8 +16,8 @@ D5	|HSPI SCK	     |GPIO14     |TFT_SCLK   |SCK        |T_CLK
 D6	|HSPI MISO	     |GPIO12     |TFT_MISO   |SDO(MISO)  |T_DO
 D7	|HSPI MOSI	     |GPIO13     |TFT_MOSI   |SDI(MOSI)  |T_DIN  
 D8	|Register/Data Select|GPIO15     |TFT_DC     |DC/RS
-G	|Ground	|GND                     |GND
-5V	|5V	|-                       |VCC
+G	|Ground	|GND                     |           |GND
+5V	|5V	|-                       |           |VCC
 3V3	|3.3V	|3.3V                    |
-RST	|Reset	|RST                     |TFT_RST     |RESET
-N/C     |Not Connected| N/C              |            |T_IRQ
+RST	|Reset	|RST                     |TFT_RST    |RESET
+N/C     |Not Connected| N/C              |           |T_IRQ
