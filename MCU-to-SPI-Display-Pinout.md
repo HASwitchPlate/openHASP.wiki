@@ -13,7 +13,7 @@ D2	|IO, I²C SDA	     |GPIO4       |
 D3	|Touch Chip Select   |GPIO0      |TOUCH_CS   |           |T_CS
 D4	|LED Backlight PWM   |GPIO2      |TFT_BCKL   |LED
 D5	|HSPI SCK	     |GPIO14     |TFT_SCLK   |SCK        |T_CLK 
-D6	|HSPI MISO	     |GPIO12     |TFT_MISO   |SDO(MISO)  |T_DO
+D6	|HSPI MISO	     |GPIO12     |TFT_MISO   |~~SDO(MISO)~~  |T_DO
 D7	|HSPI MOSI	     |GPIO13     |TFT_MOSI   |SDI(MOSI)  |T_DIN  
 D8	|Register/Data Select|GPIO15     |TFT_DC     |DC/RS
 G	|Ground	|GND                     |           |GND
