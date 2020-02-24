@@ -21,3 +21,5 @@ G	|Ground	|GND                     |           |GND
 3V3	|3.3V	|3.3V                    |
 RST	|Reset	|RST                     |TFT_RST    |RESET
 N/C     |Not Connected| N/C              |           |T_IRQ
+
+Leave the T_IRQ unconnected.
