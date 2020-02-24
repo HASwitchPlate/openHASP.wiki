@@ -1,6 +1,6 @@
 ## Wemos D1 Mini
 
-7 GPIOs are required to drive the SPI touch display:
+7 GPIOs are required to drive the SPI touch display. Including the Vcc, Gnd an Rst pins, a total of 10 connections need to be made:
 
 Pin	|Function	|ESP8266 Pin     |Config Name|Display Pin | Touch Pin
 --------|---------------|----------------|-----------|------------|----------
