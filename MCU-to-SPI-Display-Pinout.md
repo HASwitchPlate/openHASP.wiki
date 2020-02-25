@@ -13,13 +13,13 @@ D2	|IO, I²C SDA	     |GPIO4       |
 D3	|Touch Chip Select   |GPIO0      |TOUCH_CS   |           |T_CS
 D4	|LED Backlight PWM   |GPIO2      |TFT_BCKL   |LED
 D5	|HSPI SCK	     |GPIO14     |TFT_SCLK   |SCK        |T_CLK 
-D6	|HSPI MISO	     |GPIO12     |TFT_MISO   |~~SDO(MISO)~~  |T_DO
+D6	|HSPI MISO	     |GPIO12     |TFT_MISO   |           |T_DO
 D7	|HSPI MOSI	     |GPIO13     |TFT_MOSI   |SDI(MOSI)  |T_DIN  
 D8	|Register/Data Select|GPIO15     |TFT_DC     |DC/RS
 G	|Ground	|GND                     |           |GND
 5V	|5V	|-                       |           |VCC
 3V3	|3.3V	|3.3V                    |
 RST	|Reset	|RST                     |TFT_RST    |RESET
-N/C     |Not Connected| N/C              |           |T_IRQ
+N/C     |Not Connected| N/C              |           |~~SDO(MISO)~~|~~T_IRQ~~
 
-Leave the T_IRQ unconnected.
+Leave the SDO(MISO) and T_IRQ pins unconnected on the LCD.
