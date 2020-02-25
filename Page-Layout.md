@@ -31,9 +31,9 @@ These are the common properties shared among all objects:
 
 | Property | Value      | Required | Default | Description
 |----------|------------|----------|---------|------------
-| page     | 0-255      | yes      | n/a     | ID of the page the object appears on
 | id       | 0-255      | yes      | n/a     | ID of the object on this page
 | objid    | 0-255      | yes      | n/a     | ID of the object type *(see below)*
+| page     | 0-255      | no       | n/a     | ID of the page the object appears on
 | x        | int16      | no       | 0       | horizontal position on the page
 | y        | int16      | no       | 0       | vertical position on the page
 | w        | int16      | no       | 0       | width of the object
@@ -41,6 +41,8 @@ These are the common properties shared among all objects:
 | enabled  | true/false | no       | true    | object is clickable
 | hidden   | true/false | no       | false   | object is hidden
 | opacity  | 0-255      | no       | 255     | how much the the object is opaque
+
+If the `page` parameter is not present, the object is place on the same page is the previous object. If not `page` is specified for the first object, the current page being displayed is used.
 
 The maximum number of pages and objects is limited by the memory available in the MCU.
 
@@ -53,8 +55,15 @@ If any of the required `page`, `id` or `objid` properties are missing -*and the 
 Example comments
 ```json
 {"comment":" ----------- Page 2 layout ------------"}
-{"page3":" ---- My Awesome Color Picker Layout ----"}
 ```
+
+Adds a comment on a single line that is ignored.
+
+```json
+{"page":3,"comment":" ---- My Awesome Color Picker Layout ----"}
+```
+
+Set the default `page` for next object(s) to `3` besides adding a comment.
 
 | Note: If the line is not valid json, the parsing of the rest of the file is also stopped.
 
