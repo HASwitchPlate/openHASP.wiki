@@ -57,13 +57,13 @@ Example 1: Add a comment on a single line that is ignored.
 {"comment":" ----------- Page 2 layout ------------"}
 ```
 
-Example 1: Set the default `page` for next object(s) to `3` besides adding a comment.
+Example 2: Set the default `page` for next object(s) to `3` besides adding a comment.
 
 ```json
 {"page":3,"comment":" ---- My Awesome Color Picker Layout ----"}
 ```
 
-If you then omit the `page` parameter in the lines below this comment, those objects will appear on page `3`.
+If you then omit the `page` parameter in the lines below the comment of example 2, those objects will appear on page `3`.
 
 > Note: If the line is not valid json, the parsing of the rest of the file is also stopped.
 
