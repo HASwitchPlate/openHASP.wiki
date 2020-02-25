@@ -52,20 +52,20 @@ You can still hide the object on select pages if needed. Objects on this page ap
 ### Comments
 If any of the required `id` or `objid` properties are missing -*and the line is still valid json*- then it is interpreted as a comment. You can use the `page` parameter in a comment to set a default page for next objects without a `page` parameter.
 
-Example comments
+Example 1: Add a comment on a single line that is ignored.
 ```json
 {"comment":" ----------- Page 2 layout ------------"}
 ```
 
-Adds a comment on a single line that is ignored.
+Example 1: Set the default `page` for next object(s) to `3` besides adding a comment.
 
 ```json
 {"page":3,"comment":" ---- My Awesome Color Picker Layout ----"}
 ```
 
-Set the default `page` for next object(s) to `3` besides adding a comment.
+If you then omit the `page` parameter in the lines below this comment, those objects will appear on page `3`.
 
-| Note: If the line is not valid json, the parsing of the rest of the file is also stopped.
+> Note: If the line is not valid json, the parsing of the rest of the file is also stopped.
 
 ### Blank Lines
 Blank lines are allowed for readability and are ignored.
