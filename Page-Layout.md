@@ -50,7 +50,7 @@ The maximum number of pages and objects is limited by the memory available in th
 You can still hide the object on select pages if needed. Objects on this page appear on top of any objects on the underlying page.
 
 ### Comments
-If any of the required `page`, `id` or `objid` properties are missing -*and the line is still valid json*- then it is interpreted as a comment and skipped.
+If any of the required `id` or `objid` properties are missing -*and the line is still valid json*- then it is interpreted as a comment. You can use the `page` parameter in a comment to set a default page for next objects without a `page` parameter.
 
 Example comments
 ```json
