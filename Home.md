@@ -1,4 +1,9 @@
 - [Getting Started](https://github.com/fvanroie/hasp-lvgl/wiki/Getting-Started)
+- [Hardware](https://github.com/fvanroie/hasp-lvgl/wiki/Hardware)
+  - [Supported MCUs]
   - [Display Support](https://github.com/fvanroie/hasp-lvgl/wiki/Display-Support)
+- [Software](https://github.com/fvanroie/hasp-lvgl/wiki/Hardware)
+  - [Firmware]
+  - [Filesystem]
 - [Creating a Page Layout](https://github.com/fvanroie/hasp-lvgl/wiki/Page-Layout)
 - [Frequently Asked Question](https://github.com/fvanroie/hasp-lvgl/wiki/Frequently-Asked-Questions)
