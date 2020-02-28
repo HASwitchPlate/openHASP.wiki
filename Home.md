@@ -5,5 +5,8 @@
 - [Software](https://github.com/fvanroie/hasp-lvgl/wiki/Hardware)
   - [Firmware]
   - [Filesystem]
-- [Creating a Page Layout](https://github.com/fvanroie/hasp-lvgl/wiki/Page-Layout)
+- [Initial Setup]
+  - [Wifi]
+  - [Mqtt]
+- [Creating a custom Page Layout](https://github.com/fvanroie/hasp-lvgl/wiki/Page-Layout)
 - [Frequently Asked Question](https://github.com/fvanroie/hasp-lvgl/wiki/Frequently-Asked-Questions)
