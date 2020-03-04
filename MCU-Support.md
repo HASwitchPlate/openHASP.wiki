@@ -10,4 +10,4 @@ If you want to get started quickly, we recommend using one of these MCUs:
        - LOLIN D32 Pro V2.0.0
 
 Other ESPs will work. A minimum of 4 Mb flash is also recommended.
-The extra PSRam on the ESP32-Wrover is not yet supported.
+The external PSRam on the ESP32-Wrover is not yet supported.
