@@ -4,7 +4,7 @@ If you want to get started quickly, we recommend using one of these MCUs:
    - ESP8266:
        - Wemos D1 Mini
        - Lolin D1 Mini Pro V2.0.0
-   - ESP32: (only solder the inner row)
+   - ESP32:
        - Wemos D1 Mini ESP32
        - TTGO T7 V1.3 MINI32 ESP32 (Rev1)
        - LOLIN D32 Pro V2.0.0 using an extra TFT cable
