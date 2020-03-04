@@ -1,6 +1,6 @@
 - [Getting Started](https://github.com/fvanroie/hasp-lvgl/wiki/Getting-Started)
 - [Hardware](https://github.com/fvanroie/hasp-lvgl/wiki/Hardware)
-  - [Supported MCUs]
+  - [Supported MCUs](https://github.com/fvanroie/hasp-lvgl/wiki/MCU-Support)
   - [Display Support](https://github.com/fvanroie/hasp-lvgl/wiki/Display-Support)
 - [Software](https://github.com/fvanroie/hasp-lvgl/wiki/Hardware)
   - [Firmware]
