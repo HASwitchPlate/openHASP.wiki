@@ -1,5 +1,5 @@
-The layout of the pages is defined by creating a special file on the SPIFFS file system.
-This layout is read each time HASP starts up.
+The initial layout of the pages is defined by creating a special file on the SPIFFS file system.
+This layout is displayed each time HASP starts up.
 You can upload this file *(and other resource assets like fonts and images)* in the web interface Configuration > HASP Settings.
 
 ## pages.jsonl
@@ -13,7 +13,7 @@ When a malformed line is encountered, the processing of the rest of the file sto
 If you are missing objects, check the logs to see which line was processed last.
 You probably have a typo in the following line which blocks parsing the rest of the file.
 
-> Note: The complete file in its entirety is not a valid json file.
+> Note: The complete file in its entirety is *not* a valid json file.
 Each individual line however must be a valid json object.
 The file extension is `.jsonl` and not `.json`.
 
@@ -42,15 +42,15 @@ These are the common properties shared among all objects:
 | hidden   | true/false | no       | false   | object is hidden
 | opacity  | 0-255      | no       | 255     | how much the the object is opaque
 
-If the `page` parameter is not present, the object is place on the same page is the previous object. If not `page` is specified for the first object, the current page being displayed is used.
+If the `page` parameter is not present, the object is placed on the same page as the _previous object_. If `page` is not specified for the first object either, the _current page_ being displayed is used.
 
 The maximum number of pages and objects is limited by the memory available in the MCU.
 
-`"page":254` specifies that the object is on every page. It can be used for example to specify a static menu bar.
+`"page":254` indicates that the object is visible on every page. It can be used for example to specify a static menu bar.
 You can still hide the object on select pages if needed. Objects on this page appear on top of any objects on the underlying page.
 
 ### Comments
-If any of the required `id` or `objid` properties are missing -*and the line is still valid json*- then it is interpreted as a comment. You can use the `page` parameter in a comment to set a default page for next objects without a `page` parameter.
+If any of the required `id` or `objid` properties are missing -*and the line is still valid json*- then it is interpreted as a comment. You can also use the `page` parameter in a comment to set the default page of objects without a `page` parameter.
 
 Example 1: Add a comment on a single line that is ignored.
 ```json
