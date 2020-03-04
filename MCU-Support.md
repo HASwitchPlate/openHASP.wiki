@@ -9,5 +9,5 @@ If you want to get started quickly, we recommend using one of these MCUs:
        - TTGO T7 V1.3 MINI32 ESP32 (Rev1)
        - LOLIN D32 Pro V2.0.0
 
-Other ESPs will work. A minimum of 4 Mb flash is also recommended.</br>
-The extra PSRam on the ESP32-Wrover is not yet supported.
+Other ESPs will work. A minimum of 4 Mb flash is also recommended.
+</br>The extra PSRam on the ESP32-Wrover is not yet supported.
