@@ -1,10 +1,10 @@
 ## Hardware
 
 You only need an ESP and compatible display:
-- MCU: Any ESP32 or ESP8266 should work
+- MCU: Any ESP32 or ESP8266 with at least 4MB flash should work
 - TFT: Any screen supported by the TFT_eSPI library
 
-The recommended setup for *plug-and-play* is a [Lolin TFT 2.4" Touch Shield](https://github.com/fvanroie/hasp-lvgl/wiki/Display-Support#lolin-tft-24) with __one__ of the 5 directly plugable MCUs. Using these, no breadboard or jumper cables are required.
+The recommended setup for *plug-and-play* is a [Lolin TFT 2.4" Touch Shield](https://github.com/fvanroie/hasp-lvgl/wiki/Display-Support#lolin-tft-24) with __one__ of the 5 directly plugable MCUs. Using this screen and ESP, no breadboard or jumper cables are required.
 
 ## Get the firmware
 
