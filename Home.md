@@ -5,6 +5,7 @@
 - [Software](https://github.com/fvanroie/hasp-lvgl/wiki/Hardware)
   - [Firmware]
   - [Filesystem]
+  - [Install Software]
 - [Initial Setup]
   - [Wifi]
   - [Mqtt]
