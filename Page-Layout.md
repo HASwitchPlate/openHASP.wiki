@@ -5,7 +5,7 @@ You can upload this file *(and other resource assets like fonts and images)* in 
 ## pages.jsonl
 
 The location of this file is `/pages.jsonl` in the root of the filesystem.
-It uses the [JSON Lines format](https://www.jsonlines.org) with one json object on per line.
+It uses the [JSON Lines format](http://www.jsonlines.org) with one json object on per line.
 Each line should contain exactly **one** valid json object and end with a line-break `\n` *(not a comma)*.
 
 The file is interpreted **line-by-line**.
