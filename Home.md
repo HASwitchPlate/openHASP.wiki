@@ -9,5 +9,6 @@
 - [Initial Setup]
   - [Wifi]
   - [Mqtt]
+  - [Fonts]
 - [Creating a custom Page Layout](https://github.com/fvanroie/hasp-lvgl/wiki/Page-Layout)
 - [Frequently Asked Question](https://github.com/fvanroie/hasp-lvgl/wiki/Frequently-Asked-Questions)
