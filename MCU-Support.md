@@ -1,4 +1,4 @@
-There is support for the ESP8266 and ESP32 MCU's. Any board using these microcontrollers should work.
+There is support for the ESP8266 and ESP32 MCU's. Any board using these microcontrollers should work. For basic applications and testing, the ESP8266 might be sufficient. For better performance and additional capabilities, prefer the ESP32 for new deployments.
 
 If you want to get started quickly, we recommend using one of these MCUs:
    - ESP8266:
