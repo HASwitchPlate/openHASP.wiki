@@ -20,6 +20,7 @@ Only the low level hardware driver from TFT_eSPI is used to transfer the pixels 
 
 Touch Input
 - XPT2046 Resistive Touch driver
+- GT911 Capacitive Touch driver
 
 ## Lolin TFT 2.4"
 
