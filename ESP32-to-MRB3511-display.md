@@ -4,9 +4,9 @@ Pin	|Function	|ESP32 P  in     |Config Name|Display Pin | Touch Pin
 --------|---------------|----------------|-----------|------------|----------
 1	|Chip select control pin|GPIO33  |TFT_CS     |CS |
 2	|Data Command control pin|GPIO15 |TFT_DC     |RS |
-3	|Write strobe control pin|GPIO04 |TFT_WR     |WR |
-4	|Read strobe control pin |GPIO02 |TFT_RD     |RD |
-5	|TFT Reset pin       |GPIO32     |TFT_RST    |RST|
+3	|Write control pin   |GPIO04 |TFT_WR     |WR |
+4	|Read control pin    |GPIO02 |TFT_RD     |RD |
+5	|LCD Reset pin       |GPIO32     |TFT_RST    |RST|
 6	|                    |GPIO12     |TFT_D0     |D0 |
 7	|                    |GPIO13     |TFT_D1     |D1 |
 8	|                    |GPIO26     |TFT_D2     |D2 |
@@ -26,5 +26,7 @@ Pin	|Function	|ESP32 P  in     |Config Name|Display Pin | Touch Pin
 32      | Not connected      |           |           |NC
 33	|Touch IC Reset      |           |           |           |3.3V
 34	|IO, I²C SCL	     |GPIO22     |TOUCH_SCL  |           |SCL
+
+You need to desolder the 0R resistor on the back side of the panel from the 16-bit position. Then resolder the 0R resistor in the 8-bit position.
 
 There are no pins shared between the touch controller and the lcd controller.
