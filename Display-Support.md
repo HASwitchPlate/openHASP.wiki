@@ -8,6 +8,8 @@ Only the low level hardware driver from TFT_eSPI is used to transfer the pixels 
     - 2.4" (SKU MSP2402) [aliexpress][4]
     - 2.8" (SKU MSP2807)
     - 3.2" (SKU MSP3218)
+
+## [Parallel Displays][2]
 - 8-bit Parallel display (ESP32 only):
     - [3.5" with Capacitive touchscreen][5] (SKU MRB3511)
 
