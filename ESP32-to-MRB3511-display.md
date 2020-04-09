@@ -28,6 +28,4 @@ G	|Ground	|GND                     |           |GND
 RST	|Reset	|RST                     |TFT_RST    |RESET
 N/C     |Not Connected| N/C              |           |~~SDO(MISO)~~|~~T_IRQ~~
 
-MOSI and SCK are shared between the touch controller and the lcd controller.
-
-Leave the SDO(MISO) and T_IRQ pins unconnected on the LCD.
+There are no pins shared between the touch controller and the lcd controller.
