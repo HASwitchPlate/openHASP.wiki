@@ -9,7 +9,7 @@ Only the low level hardware driver from TFT_eSPI is used to transfer the pixels 
     - 2.8" (SKU MSP2807)
     - 3.2" (SKU MSP3218)
 
-## [Parallel Displays][2]
+## [Parallel Displays][6]
 - 8-bit Parallel display (ESP32 only):
     - [3.5" with Capacitive touchscreen][5] (SKU MRB3511)
 
@@ -19,6 +19,7 @@ Only the low level hardware driver from TFT_eSPI is used to transfer the pixels 
 [3]: https://www.aliexpress.com/item/32919729730.html
 [4]: https://www.aliexpress.com/item/4000294227273.html
 [5]: https://github.com/fvanroie/hasp-lvgl/wiki/ESP32-to-MRB3511-display
+[6]: http://www.lcdwiki.com/Main_Page#Parallel-Port_Display
 
 Touch Input
 - XPT2046 Resistive Touch driver
