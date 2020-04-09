@@ -1,4 +1,4 @@
-15 GPIOs are required to drive the 8-bit parallel display. Another 3 GPIOs are needed for the I²C touch sensor. Including the Vcc, Gnd an Rst pins, a total of 21 connections need to be made to the MCU:
+14 GPIOs are required to drive the 8-bit parallel display. Another 3 GPIOs are needed for the I²C touch sensor. Including the Vcc, Gnd an Rst pins, a total of 20 connections need to be made to the MCU:
 
 Pin	|Function	|ESP32 P  in     |Config Name|Display Pin | Touch Pin
 --------|---------------|----------------|-----------|------------|----------
