@@ -37,3 +37,5 @@ The screen is **plug-and-play** with these MCU's:
 To use PWM dimming, solder the TFT-LED pin to either D1, D2 or D4. **D4 is recommended** for Backlight control, as this leaves D1 and D2 available for I²C. Do *not* use D3 because it is already in use for touch.
 
 If you have another MCU, you can still use this display using jumper cables. Or you can solder a row of headers at the bottom of the display to plug it into a breadboard.
+
+Note that D4 on the ESP8266 D1 mini is GPIO16 on the D1 mini ESP32.
