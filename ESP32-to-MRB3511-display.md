@@ -7,24 +7,24 @@ Pin	|Function	|ESP32 P  in     |Config Name|Display Pin | Touch Pin
 TX	|TXD	        |TXD             |
 RX	|RXD	        |RXD             |
 A0	|Analog input, max 3.3V input|A0 |
-D0	|Display Chip Select |GPIO16     | TFT_CS    |CS
-D1	|IO, I²C SCL	     |GPIO22     |           |           |TOUCH_SCL
-D2	|IO, I²C SDA	     |GPIO21     |           |           |TOUCH_SDA
-	|Touch Chip Interrupt|GPIO34     |TOUCH_IRQ  |           |T_IRQ
-	|LED Backlight PWM   |GPIO5      |TFT_BCKL   |LED
-	|Chip select control pin|GPIO33  |TFT_CS 
-	|Data Command control pin|GPIO15 |TFT_DC
-	|TFT Reset pin       |GPIO32     |TFT_RST
-	|Write strobe control pin|GPIO04 |TFT_WR
-	|Read strobe control pin |GPIO02 |TFT_RD
-	|                    |GPIO12     |TFT_D0
-	|                    |GPIO13     |TFT_D1
-	|                    |GPIO26     |TFT_D2
-	|8-bit parallel data |GPIO25     |TFT_D3
-	|                    |GPIO17     |TFT_D4
-	|                    |GPIO16     |TFT_D5
-	|                    |GPIO27     |TFT_D6
-	|                    |GPIO14     |TFT_D7
+D0	|Display Chip Select |GPIO16     |TFT_CS     |CS
+D1	|IO, I²C SCL	     |GPIO22     |TOUCH_SCL  |           |TOUCH_SCL
+D2	|IO, I²C SDA	     |GPIO21     |TOUCH_SDA  |           |TOUCH_SDA
+34	|Touch Chip Interrupt|GPIO34     |TOUCH_IRQ  |           |T_IRQ
+5	|LED Backlight PWM   |GPIO5      |TFT_BCKL   |LED
+33	|Chip select control pin|GPIO33  |TFT_CS     |  |
+15	|Data Command control pin|GPIO15 |TFT_DC     |  |
+32	|TFT Reset pin       |GPIO32     |TFT_RST     |  |
+4	|Write strobe control pin|GPIO04 |TFT_WR     |  |
+2	|Read strobe control pin |GPIO02 |TFT_RD     |  |
+12	|                    |GPIO12     |TFT_D0     |  |
+13	|                    |GPIO13     |TFT_D1     |  |
+26	|                    |GPIO26     |TFT_D2     |  |
+25	|8-bit parallel data |GPIO25     |TFT_D3     |  |
+17	|                    |GPIO17     |TFT_D4     |  |
+16	|                    |GPIO16     |TFT_D5     |  |
+27	|                    |GPIO27     |TFT_D6     |  |
+14	|                    |GPIO14     |TFT_D7     |  |
 G	|Ground	|GND                     |           |GND
 5V	|5V	|-                       |           |VCC
 3V3	|3.3V	|3.3V                    |
