@@ -4,7 +4,6 @@ Pin	|Function	|ESP32 P  in     |Config Name|Display Pin | Touch Pin
 --------|---------------|----------------|-----------|------------|----------
 TX	|TXD	        |TXD             |
 RX	|RXD	        |RXD             |
-A0	|Analog input, max 3.3V input|A0 |
 D0	|Display Chip Select |GPIO16     |TFT_CS     |CS
 D1	|IO, I²C SCL	     |GPIO22     |TOUCH_SCL  |           |TOUCH_SCL
 D2	|IO, I²C SDA	     |GPIO21     |TOUCH_SDA  |           |TOUCH_SDA
