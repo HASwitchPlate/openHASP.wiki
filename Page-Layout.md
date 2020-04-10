@@ -82,11 +82,22 @@ Besides the common properties listed above, each object type can have specific p
 | Property | Value      | Required | Default | Description
 |----------|------------|----------|---------|--------------
 | toggle   | boolean    | no       | true    | When enabled, creates a toggle-on/toggle-off button. If false, creates a normal button
-| val      | int16      | no       | 0          | The value: 1 for toggled, 0 for untoggled
+| val      | int16      | no       | 0       | The value: 1 for toggled, 0 for untoggled
+| txt      | string     | no       | ""      | The text of the label
+| mode     | string     | no       | expand  | The wrapping mode of long text labels
 
-Normal Switches send touch events out as they occor. The possible events are: DOWN, SHORTPRESS, LONGPRESS, HOLD, RELEASE and PRESSLOST. The HOLD event is repeated every 400ms while the button is still pressed. A PRESSLOST event occurs when the object looses the focus while the screen is still being touched.
+Normal Switches send touch events out as they occor. The possible events are:
 
-Toggle Switches only send out their new value when toggled.
+- DOWN: Occurs when a button goes from unpressed to being pressed
+- SHORT: The button was release in a short time (short click)
+- LONG: Event is send when the button is *still* being pressed after the threshold
+- HOLD: The HOLD event is repeated every 400ms while the button is still pressed
+- UP: The button is released
+- LOST: The LOST event occurs when the object looses the focus while the screen is still being touched
+
+Toggle Switches only send out their new value (0 or 1) when toggled.
+
+Possible wrapping modes are: expand, break, dots, scroll and loop
 
 ### Checkbox
 **objid:11**
@@ -102,6 +113,9 @@ Toggle Switches only send out their new value when toggled.
 | Property | Value      | Required | Default    | Description
 |----------|------------|----------|------------|--------------
 | txt      | string     | no       | "Text"     | The text of the label
+| mode     | string     | no       | expand     | The wrapping mode of long text labels
+
+Possible wrapping modes are: expand, break, dots, scroll and loop
 
 ```json
 {"page":2,"id":1,"objid":12,"h":24,"w":120,"txt":"\ufe05 Icon Demo"}
@@ -122,6 +136,8 @@ Toggle Switches only send out their new value when toggled.
 | Property | Value      | Required | Default | Description
 |----------|------------|----------|---------|--------------
 | val      | uint16     | no       | 0       | The selected color in RBG565 format
+| color    | hex string | no       | 0       | The selected color in html format #rrggbb
+| rect     | boolean    | no       | false   | True if the color picker has a rectangular shape like a slider. False for a circular shape.
 
 
 ### Slider
@@ -177,16 +193,17 @@ Toggle Switches only send out their new value when toggled.
 |------------|------------|----------|---------|---------------
 | val        | byte       | no       | 0       | The brightness of the indicator 0-255
 
-### Drop-down List
+### Dropdown List
 **objid:50**
 
 | Property | Value      | Required | Default | Description
 |----------|------------|----------|---------|--------------------------
-| txt      | string     | no       | ""      | The items separated by \n
+| options  | string     | no       | ""      | The items separated by \n
 | val      | int16      | no       | 0       | The number of the selected item
+| txt      | string     | no       | ""      | *Read-only* The text of the selected item
 
 To change the currently selected item, use the `val` attribute.
-To change the items in the list, use the `txt` attribute.
+To change the items in the list, use the `options` attribute.
 
 When the item is changed both `val` and `txt` of the newly selected item are send out.
 
@@ -196,11 +213,15 @@ When the item is changed both `val` and `txt` of the newly selected item are sen
 
 | Property | Value      | Required | Default | Description
 |----------|------------|----------|---------|--------------------------
-| txt      | string     | no       | ""      | The items separated by \n
+| options  | string     | no       | ""      | The items separated by \n
 | val      | int16      | no       | 0       | The number of the selected item
+| txt      | string     | no       | ""      | *Read-only* The text of the selected item
+| rows     | int8       | no       | 3       | The number ow rows that are visible
+
+Note: A roller does not use the `h` attribute to set its height, but uses the rows to set the visible number of rows instead.
 
 To change the currently selected item, use the `val` attribute.
-To change the items in the list, use the `txt` attribute.
+To change the items in the list, use the `options` attribute.
 
 When the item is changed both `val` and `txt` of the newly selected item are send out.
 
