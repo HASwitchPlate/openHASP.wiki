@@ -7,7 +7,7 @@ Pin	|Function	|ESP32 P  in   |Config Name|Display Pin |
 3     | Not connected      |           |           |NC
 4     |LED Backlight PWM *5V*   |      |TFT_BCKL   |5V
 5-10  | Not connected      |           |           |NC
-11    | Touch Interrupt    |           |TOUCH_IRQ  |TP_IRQ
+11    | Touch Interrupt    |NC         |           |TP_IRQ
 12-13 | Not connected      |           |           |NC
 14    |Module Ground       |GND        |           |GND
 15-16 | Not connected      |           |           |NC
