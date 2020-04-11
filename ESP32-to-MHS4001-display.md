@@ -1,4 +1,4 @@
-6 GPIOs are required to drive the SPI display. Another GPIO are needed for the I²C touch sensor. Including the Vcc, Gnd an Rst pins, a total of 12 connections need to be made to the MCU:
+6 GPIOs are required to drive the SPI display. One additional GPIO is needed for the XPT2606 touch sensor. Including the Vcc and Gnd pins, a total of 12 connections need to be made to the MCU:
 
 Pin	|Function	|ESP32 P  in   |Config Name|Display Pin |
 --------|---------------|--------------|-----------|------------|
@@ -12,15 +12,15 @@ Pin	|Function	|ESP32 P  in   |Config Name|Display Pin |
 14    |Module Ground       |GND        |           |GND
 15-16 | Not connected      |           |           |NC
 17    |Module Power        |3.3V       |           |3.3V
-18    |Data Command control pin|GPIO15 |TFT_DC     |LCD_RS
-19    |SPI Master Out Slave In |GPIO33 |TFT_MOSI   |LCD/SI/TP_SI
+18    |Data Command control pin|GPIO4  |TFT_DC     |LCD_RS
+19    |SPI Master Out Slave In |GPIO23 |TFT_MOSI   |LCD/SI/TP_SI
 20    |Not connected       |           |           |NC
-21    |Touch Panel Slave Out|GPIO33    |TFT_MISO   |TP_SO
+21    |Touch Panel Slave Out|GPIO19    |TFT_MISO   |TP_SO
 22    |LCD Reset pin       |GPIO32     |TFT_RST    |RST
-23    |SPI Clock           |GPIO5      |TFT_SCLK   |LCD_SCK/TP_SCK
-24    |Chip select control pin|GPIO33  |TFT_CS     |LCD_CS
+23    |SPI Clock           |GPIO18     |TFT_SCLK   |LCD_SCK/TP_SCK
+24    |Chip select control pin|GPIO15  |TFT_CS     |LCD_CS
 25    |Module Ground	   |GND        |           |GND
-26    |Touch Chip Select   |GPIO34     |TOUCH_CS   |TP_CS
+26    |Touch Chip Select   |GPIO22     |TOUCH_CS   |TP_CS
 
 By default, pin 2 is connected to 5V and the display backlight LED is always on. In order to control the brightness of the backlight, you need to add a PNP transistor between pin 5 and the GPIO.
 
