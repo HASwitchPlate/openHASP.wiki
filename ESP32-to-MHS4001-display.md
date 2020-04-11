@@ -22,7 +22,7 @@ Pin	|Function	|ESP32 P  in   |Config Name|Display Pin |
 25    |Module Ground	   |GND        |           |GND
 26    |Touch Chip Select   |GPIO22     |TOUCH_CS   |TP_CS
 
-By default, pin 2 is connected to 5V and the display backlight LED is always on. In order to control the brightness of the backlight, you need to add a PNP transistor between pin 5 and the GPIO.
+By default, pin 2 is connected to 5V and the display backlight LED is always on. In order to control the power of the backlight, you need to add a PNP transistor between pin 5 and the GPIO. PWM gives a noticable flicker, so only use it to turn the screen on or off.
 
 SPI MISO, MOSI and SCLK are shared between the touch controller and the lcd controller.
 
