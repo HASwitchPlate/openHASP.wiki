@@ -25,3 +25,18 @@ Pin	|Function	|ESP32 P  in   |Config Name|Display Pin |
 By default, pin 2 is connected to 5V and the display backlight LED is always on. In order to control the brightness of the backlight, you need to add a PNP transistor between pin 5 and the GPIO.
 
 SPI MISO, MOSI and SCLK are shared between the touch controller and the lcd controller.
+
+## lcd_mhs4001 config:
+```ini
+raspberrypi =
+    -D RPI_DISPLAY_TYPE=1
+    -D ST7796_DRIVER=1
+    -D TFT_WIDTH=320
+    -D TFT_HEIGHT=480
+    -D TFT_ROTATION=0 ; 0=0, 1=90, 2=180 or 3=270 degree
+    -D SPI_FREQUENCY=80000000
+    -D SPI_TOUCH_FREQUENCY=2500000
+    -D USER_SETUP_LOADED=1
+    -D TOUCH_DRIVER=0 ; XPT2606 Resistive touch panel driver
+    -D SUPPORT_TRANSACTIONS
+```
