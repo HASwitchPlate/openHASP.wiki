@@ -40,3 +40,16 @@ raspberrypi =
     -D TOUCH_DRIVER=0 ; XPT2606 Resistive touch panel driver
     -D SUPPORT_TRANSACTIONS
 ```
+
+## HASP build_flags
+```
+build_flags =
+    ${flags.esp32_flags}
+; -- TFT_eSPI build options ------------------------
+    ${lcd.raspberrypi}
+    ${pins.vspi32}
+    -D TFT_CS=15
+    -D TFT_DC=4
+    -D TFT_RST=32
+    -D TOUCH_CS=22
+```
