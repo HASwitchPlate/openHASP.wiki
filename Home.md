@@ -1,14 +1,1 @@
-- [Getting Started](https://github.com/fvanroie/hasp-lvgl/wiki/Getting-Started)
-- [Hardware](https://github.com/fvanroie/hasp-lvgl/wiki/Hardware)
-  - [Supported MCUs](https://github.com/fvanroie/hasp-lvgl/wiki/MCU-Support)
-  - [Display Support](https://github.com/fvanroie/hasp-lvgl/wiki/Display-Support)
-- [Software](https://github.com/fvanroie/hasp-lvgl/wiki/Hardware)
-  - [Firmware]
-  - [Filesystem]
-  - [Install Software]
-- [Initial Setup]
-  - [Wifi]
-  - [Mqtt]
-  - [Fonts]
-- [Creating a custom Page Layout](https://github.com/fvanroie/hasp-lvgl/wiki/Page-Layout)
-- [Frequently Asked Question](https://github.com/fvanroie/hasp-lvgl/wiki/Frequently-Asked-Questions)
+You can find the documentation on this site: [https://fvanroie.github.io/hasp-lvgl/](https://fvanroie.github.io/hasp-lvgl/)
