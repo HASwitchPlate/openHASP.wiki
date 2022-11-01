@@ -1,1 +1,1 @@
-You can find the documentation on this site: [https://openhasp.haswitchplate.com/](https://openhasp.haswitchplate.com/)
+You can find the documentation on this site: [https://www.openhasp.com](https://www.openhasp.com/)
